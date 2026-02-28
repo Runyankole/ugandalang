@@ -1,0 +1,48 @@
+[
+  {
+    "language": "Luganda",
+    "phrases": [
+      {
+        "category": "Greetings",
+        "original": "Wasuze otya nnyabo?",
+        "english": "How did you spend the night madam?",
+        "french": "Comment avez-vous passé la nuit madame?",
+        "german": "Wie haben Sie die Nacht verbracht, gnädige Frau?",
+        "arabic": "كيف قضيت الليل يا سيدتي؟",
+        "swahili": "Umekulaje usiku bibi?",
+        "chinese": "女士，你晚上过得怎么样？",
+        "hindi": "आपने रात कैसे बिताई महोदया?",
+        "author": "Kato Wasswa"
+      },
+      {
+        "category": "Greetings",
+        "original": "Bulungi ssebo",
+        "english": "Fine sir",
+        "french": "Bien monsieur",
+        "german": "Gut, mein Herr",
+        "arabic": "بخير يا سيدي",
+        "swahili": "Nzuri bwana",
+        "chinese": "很好，先生",
+        "hindi": "ठीक हूँ महोदय",
+        "author": "Nakato Grace"
+      }
+    ]
+  },
+  {
+    "language": "Runyankole",
+    "phrases": [
+      {
+        "category": "Polite Vocabulary",
+        "original": "Webare",
+        "english": "Thank you",
+        "french": "Merci",
+        "german": "Danke",
+        "arabic": "شكرا لك",
+        "swahili": "Asante",
+        "chinese": "谢谢",
+        "hindi": "धन्यवाद",
+        "author": "Muhangi Robert"
+      }
+    ]
+  }
+]
